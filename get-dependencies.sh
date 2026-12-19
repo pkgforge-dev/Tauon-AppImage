@@ -65,6 +65,7 @@ get-debloated-pkgs --add-common --prefer-nano ffmpeg-mini
 
 # Comment this out if you need an AUR package
 #make-aur-package tauon-music-box-git
+make-aur-package zenity-rs-bin
 
 echo "Building tauon-music-box..."
 echo "---------------------------------------------------------------"

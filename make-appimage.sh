@@ -30,10 +30,13 @@ quick-sharun \
 	/usr/lib/libopusfile.so*      \
 	/usr/lib/libsamplerate.so*    \
 	/usr/lib/libimagequant.so*    \
-	/usr/lib/libopenjp2.so*		  
+	/usr/lib/libopenjp2.so*		  \
+	/usr/bin/zenity
 		  
 
 # Additional changes can be done in between here
+echo 'SDL_HINT_FILE_DIALOG_DRIVER=zenity' >> ./AppDir/.env
+
 
 # Turn AppDir into AppImage
 quick-sharun --make-appimage
